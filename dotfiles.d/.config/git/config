@@ -3,5 +3,6 @@
 [user]
 	email = uasi@uasi.jp
 	name = Tomoki Aonuma
-[url "git@github.com:"]
-	pushInsteadOf = https://github.com/
+[credential]
+	helper = cache --timeout 21600
+	helper = oauth -device
