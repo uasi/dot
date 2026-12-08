@@ -17,6 +17,7 @@ package_manager = "aube"
 "~/.config/git/config" = {}
 "~/.config/helix/config.toml" = {}
 "~/.config/jj/config.toml" = {}
+"~/.config/maki/init.lua" = {}
 
 [dotfiles."~/.bash_profile/load_profile"]
 line = "[[ -f ~/.profile && -z \"${SH_PROFILE_LOADED:-}\" ]] && . ~/.profile"
