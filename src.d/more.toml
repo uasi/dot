@@ -1,4 +1,5 @@
 [tools]
+"aqua:hickford/git-credential-oauth" = "latest"
 jjui = "latest"
 node = "latest"
 pnpm = "latest"
