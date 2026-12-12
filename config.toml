@@ -18,6 +18,7 @@ package_manager = "aube"
 "~/.config/helix/config.toml" = {}
 "~/.config/jj/config.toml" = {}
 "~/.config/maki/init.lua" = {}
+"~/.zsh/**" = {}
 
 [dotfiles."~/.bash_profile/load_profile"]
 line = "[[ -f ~/.profile && -z \"${SH_PROFILE_LOADED:-}\" ]] && . ~/.profile"
@@ -26,6 +27,11 @@ position = "prepend"
 [dotfiles."~/.profile/loaded_marker"]
 line = "SH_PROFILE_LOADED=1"
 position = "prepend"
+
+[dotfiles."~/.zshrc/source_rc_files"]
+block = """
+for f (~/.zsh/rc/*.zsh(on)) source "$f"
+"""
 
 [bootstrap.mise_shell_activate]
 bash = true
